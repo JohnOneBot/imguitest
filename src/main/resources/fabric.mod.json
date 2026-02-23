@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "imguitest",
+  "version": "${version}",
+  "name": "ImGui Test",
+  "description": "Simple Fabric mod that toggles an ImGui window with Right Shift.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.imguitest.ImGuiTestClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.11",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
